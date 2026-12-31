@@ -1,4 +1,19 @@
-## Hi there 👋
+CS BS and MS student at Stanford, focusing on AI and human-computer interaction
+
+
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣀⣀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣼⡟⢻⣿⣿⣿⣿⣿⣿⡤
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣷⣾⣿⣿⣿⣿⣿⣿⣟
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⠟⠛⠛⠛⠛⠋
+⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣸⣿⣿⣿⡿⠶⠶⠶⠆⠀⠀
+⢸⣇⡀⠀⠀⠀⠀⠀⢰⣶⣾⣿⣿⣿⣿⣄⣀⡀⠀⠀⠀⠀
+⢸⣿⣇⡀⠀⠀⣀⣶⣾⣿⣿⣿⣿⣿⣿⡟⠛⡇⠀⠀⠀⠀
+⢸⣿⣿⣷⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠈⠀⠀⠀⠀⠀
+⠀⠉⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠏⠁⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠈⠿⣿⣿⣿⣿⣿⣿⣿⠿⠇⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠉⣿⣿⠿⠉⠹⢿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣿⠉⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠉⠁⠀⠀⠀⠈⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀
 
 <!--
 **rrsudev/rrsudev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
